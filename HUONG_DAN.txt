@@ -1,0 +1,42 @@
+ỨNG DỤNG TRA CỨU TBLT – GLOBAL SUCCESS 10·11·12 (bản cài lên điện thoại Android – PWA)
+
+Thư mục gồm: index.html, plan.js, ai.js, data.js (toàn bộ dữ liệu), sw.js (chạy offline),
+manifest.webmanifest và 3 biểu tượng. Giữ tất cả các file này trong cùng một thư mục.
+
+1. ĐƯA LÊN MẠNG (bắt buộc 1 lần để cài được lên điện thoại)
+   App chỉ cài lên màn hình chính và chạy offline khi được mở qua đường link https.
+   Cách nhanh nhất – Netlify Drop (miễn phí):
+     1) Trên máy tính, giải nén file zip.
+     2) Vào https://app.netlify.com/drop, đăng nhập (dùng tài khoản Google cũng được).
+     3) Kéo cả thư mục TraCuu_TBLT_App thả vào trang. Netlify cho một link dạng https://….netlify.app
+        (đổi tên ở Site configuration → Change site name).
+   Hoặc GitHub Pages: tạo repository → Add file → Upload files (tải lên tất cả file trong thư mục)
+     → Settings → Pages → Branch: main, / (root) → Save.
+
+2. CÀI LÊN ĐIỆN THOẠI ANDROID
+   1) Mở link https ở bước 1 bằng Chrome trên điện thoại, chờ trang tải xong.
+   2) Bấm menu ⋮ → "Cài đặt ứng dụng" (hoặc "Thêm vào màn hình chính").
+   3) Biểu tượng "Tra cứu TBLT" xuất hiện trên màn hình. Mở 1 lần khi có mạng; sau đó dùng được cả khi offline.
+   (iPhone: mở bằng Safari → nút Chia sẻ → Thêm vào MH chính.)
+
+3. LIÊN KẾT VỚI AI – nút "AI & dữ liệu"
+   a) Cài đặt Gemini:
+      - Vào https://aistudio.google.com → Get API key → Create API key → sao chép.
+      - Dán vào ô "Gemini API key", bấm "Thử kết nối". Nếu báo lỗi tên model, bấm "Tải danh sách model" và chọn một model có chữ "flash".
+      - Key chỉ lưu trên điện thoại của bạn. Không gửi key cho người khác, không ghi key vào file.
+   b) Trong từng bài, thẻ "AI":
+      - Soạn chuỗi TBLT chi tiết; Gợi ý hoạt động mới; Kiểm tra / bổ sung đáp án; Tìm tài liệu tham khảo.
+      - Kết quả dạng dữ liệu luôn hiện "Xem trước"; chỉ khi bấm "Nạp vào app" mới được lưu.
+   c) Không có key? Dùng "Xuất gói cho AI": chọn Lớp/Unit/Lesson ở bộ lọc → Tạo gói → Sao chép →
+      dán vào Gemini, ChatGPT hoặc Claude → sao chép JSON AI trả về → thẻ "Nhập kết quả" → Kiểm tra → Nạp.
+   d) "Dữ liệu đã nạp": xem lịch sử nạp, sao lưu toàn bộ dữ liệu cá nhân ra file .json, khôi phục trên máy khác,
+      hoặc xóa dữ liệu do AI nạp.
+   Lưu ý: AI có thể sai. Luôn đọc lại đáp án và kiểm tra link trước khi dùng trong giáo án.
+
+4. CẬP NHẬT APP SAU NÀY
+   Sửa file xong, mở sw.js, đổi "tracuu-tblt-v2" thành số mới (v3, v4…), rồi tải lại thư mục lên Netlify/GitHub.
+   Mở app khi có mạng, đóng và mở lại một lần để nhận bản mới.
+
+5. DỮ LIỆU CÁ NHÂN
+   Giỏ hoạt động, đáp án đã sửa, hoạt động của tôi, dữ liệu AI đã nạp và API key lưu trong app trên từng thiết bị.
+   Gỡ app hoặc xóa dữ liệu Chrome sẽ mất – hãy dùng "Sao lưu" thường xuyên.
